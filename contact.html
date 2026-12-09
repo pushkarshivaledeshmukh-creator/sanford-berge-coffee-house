@@ -1,140 +1,123 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SANFORD BERGE COFFEE HOUSE | Contact</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#24170f">
+  <meta name="description" content="Contact and visit Sanford Berge Coffee House in Kothrud, Pune.">
+  <title>Contact | Sanford Berge Coffee House</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
 </head>
 <body>
-    <!-- Sticky top navigation bar -->
-    <header class="site-header">
-        <div class="container navbar">
-            <a href="./index.html" class="brand-name">SANFORD BERGE COFFEE HOUSE</a>
-            <button type="button" id="menuToggleBtn" class="menu-toggle" aria-label="Toggle navigation menu">Menu</button>
-            <nav id="mainNav" class="nav-links">
-                <a href="./index.html" class="nav-link">Home</a>
-                <a href="./menu.html" class="nav-link">Menu</a>
-                <a href="./gallery.html" class="nav-link">Gallery</a>
-                <a href="./contact.html" class="nav-link active">Contact</a>
-            </nav>
-        </div>
-    </header>
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="./index.html" class="brand-name">SANFORD BERGE COFFEE HOUSE</a>
+      <button type="button" id="menuToggleBtn" class="menu-toggle"
+              aria-label="Toggle navigation" aria-expanded="false">Menu</button>
+      <nav id="mainNav" class="nav-links" aria-label="Main navigation">
+        <a href="./index.html" class="nav-link">Home</a>
+        <a href="./menu.html" class="nav-link">Menu</a>
+        <a href="./gallery.html" class="nav-link">Gallery</a>
+        <a href="./contact.html" class="nav-link active" aria-current="page">Contact</a>
+      </nav>
+    </div>
+  </header>
 
-    <main>
-        <section class="page-header">
-            <div class="container">
-                <h1>Visit Us or Send an Inquiry</h1>
-                <p>Book a table, ask about menu items, or get directions in Kothrud, Pune.</p>
-            </div>
+  <main>
+    <section class="hero-section">
+      <div class="container hero-content">
+        <p class="eyebrow">We’d be happy to welcome you</p>
+        <h1>Contact &amp; Visit</h1>
+        <p class="hero-subtitle">
+          Find Sanford Berge Coffee House in Kothrud, Pune, or contact the
+          café to confirm current details before visiting.
+        </p>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="container contact-layout">
+        <section class="contact-card">
+          <h2>Find the Café</h2>
+          <p class="contact-label">Address</p>
+          <p>
+            Shop Number 6, Lane Number 4B, Right Bhusari Colony,
+            Paud Road, Kothrud, Pune.
+          </p>
+
+          <a class="btn btn-primary"
+             href="https://www.google.com/maps/search/?api=1&query=Sanford+Berge+Coffee+House+Shop+Number+6+Lane+Number+4B+Right+Bhusari+Colony+Paud+Road+Kothrud+Pune"
+             target="_blank" rel="noopener noreferrer">Open Google Maps</a>
+
+          <h3>Before visiting</h3>
+          <p>
+            Please contact the café directly to confirm opening hours,
+            menu availability and booking arrangements.
+          </p>
         </section>
 
-        <section class="section-block">
-            <div class="container two-col-layout">
-                <!-- Cafe location and direct contact details -->
-                <div class="contact-details-box">
-                    <h2>Cafe Location &amp; Contact</h2>
-                    <p><strong>Address:</strong> Shop Number 6, Lane Number 4B, Right Bhusari Colony, Paud Road, Kothrud, Pune</p>
-                    <p><strong>Phone:</strong> [TO REPLACE]</p>
-                    <p><strong>Email:</strong> [TO REPLACE]</p>
-                    <p><strong>Hours:</strong> [TO REPLACE: Add daily opening and closing hours]</p>
-                    <div class="inline-actions">
-                        <a href="tel:+910000000000" class="btn btn-primary">Call Us</a>
-                        <a href="https://maps.google.com/?q=Right+Bhusari+Colony+Paud+Road+Kothrud+Pune" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Google Maps</a>
-                    </div>
-                </div>
+        <section class="contact-card">
+          <h2>Send an Inquiry</h2>
+          <p>
+            This form opens your email application with your message prepared.
+            You can review it and send it from there.
+          </p>
 
-                <!-- Inquiry and table booking form -->
-                <div class="form-box">
-                    <h2>Booking &amp; Inquiry Form</h2>
-                    <p class="form-note">Replace the action URL below with your own working Google Form link or mailto address when publishing.</p>
-                    <form id="contactForm" action="mailto:[TO REPLACE: cafe-email@example.com]" method="post">
-                        <div class="form-group">
-                            <label for="guestName">Full Name</label>
-                            <input type="text" id="guestName" name="guestName" required minlength="2" maxlength="60">
-                        </div>
+          <form id="contactForm">
+            <label for="visitorName">Your name</label>
+            <input id="visitorName" name="name" type="text"
+                   autocomplete="name" required>
 
-                        <div class="form-group">
-                            <label for="guestEmail">Email Address</label>
-                            <input type="email" id="guestEmail" name="guestEmail" required>
-                        </div>
+            <label for="visitorEmail">Your email</label>
+            <input id="visitorEmail" name="email" type="email"
+                   autocomplete="email" required>
 
-                        <div class="form-group">
-                            <label for="guestCount">Number of Guests</label>
-                            <input type="number" id="guestCount" name="guestCount" required>
-                        </div>
+            <label for="visitorMessage">Message</label>
+            <textarea id="visitorMessage" name="message" rows="5"
+                      required></textarea>
 
-                        <div class="form-group">
-                            <span class="group-label">Request Type</span>
-                            <div class="radio-row">
-                                <label class="inline-label">
-                                    <input type="radio" name="requestType" value="Table Booking" required>
-                                    Table Booking
-                                </label>
-                                <label class="inline-label">
-                                    <input type="radio" name="requestType" value="General Inquiry">
-                                    General Inquiry
-                                </label>
-                            </div>
-                        </div>
+            <button type="submit" class="btn btn-primary">Prepare Email</button>
+            <p id="formMessage" class="form-message" role="status"></p>
+          </form>
 
-                        <div class="form-group">
-                            <label for="guestMessage">Note or Order Request</label>
-                            <input type="text" id="guestMessage" name="guestMessage" required minlength="3" maxlength="140">
-                        </div>
-
-                        <div class="form-group">
-                            <label class="inline-label">
-                                <input type="checkbox" id="confirmDetails" name="confirmDetails" required>
-                                I confirm my details are accurate for the cafe team.
-                            </label>
-                        </div>
-
-                        <p id="formFeedback" class="form-feedback"></p>
-                        <button type="submit" class="btn btn-primary">Order Today</button>
-                    </form>
-                </div>
-            </div>
+          <p class="form-note">
+            The café’s email address has not been added because it has not
+            been confirmed. The form will need that address to send inquiries.
+          </p>
         </section>
-    </main>
+      </div>
+    </section>
+  </main>
 
-    <!-- Footer -->
-    <footer class="site-footer">
-        <div class="container footer-grid">
-            <div>
-                <h3>SANFORD BERGE COFFEE HOUSE</h3>
-                <p>Shop Number 6, Lane Number 4B, Right Bhusari Colony, Paud Road, Kothrud, Pune</p>
-                <p>Phone: [TO REPLACE]</p>
-                <p>Email: [TO REPLACE]</p>
-            </div>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>SANFORD BERGE COFFEE HOUSE</h3>
+        <p>Shop Number 6, Lane Number 4B, Right Bhusari Colony, Paud Road, Kothrud, Pune.</p>
+      </div>
+      <div>
+        <h3>Explore</h3>
+        <ul class="footer-list">
+          <li><a href="./index.html">Home</a></li>
+          <li><a href="./menu.html">Menu</a></li>
+          <li><a href="./gallery.html">Gallery</a></li>
+          <li><a href="./contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Find Us</h3>
+        <p><a href="https://www.google.com/maps/search/?api=1&query=Sanford+Berge+Coffee+House+Kothrud+Pune"
+              target="_blank" rel="noopener noreferrer">Open Google Maps</a></p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>Sanford Berge Coffee House</p>
+    </div>
+  </footer>
 
-            <div>
-                <h3>Quick Links</h3>
-                <ul class="footer-list">
-                    <li><a href="./index.html">Home</a></li>
-                    <li><a href="./menu.html">Menu</a></li>
-                    <li><a href="./gallery.html">Gallery</a></li>
-                    <li><a href="./contact.html">Contact</a></li>
-                </ul>
-            </div>
-
-            <div>
-                <h3>Connect With Us</h3>
-                <ul class="footer-list">
-                    <li><a href="https://maps.google.com/?q=Right+Bhusari+Colony+Paud+Road+Kothrud+Pune" target="_blank" rel="noopener noreferrer">Google Maps Location</a></li>
-                    <li><a href="[TO REPLACE: Instagram or Social URL]">Instagram / Social Media</a></li>
-                    <li><a href="tel:+910000000000">Direct Phone Call</a></li>
-                </ul>
-            </div>
-        </div>
-        <div class="container footer-bottom">
-            <p>SANFORD BERGE COFFEE HOUSE &copy; 2026. All rights reserved.</p>
-        </div>
-    </footer>
-
-    <script src="script.js"></script>
+  <script src="./script.js"></script>
 </body>
 </html>
