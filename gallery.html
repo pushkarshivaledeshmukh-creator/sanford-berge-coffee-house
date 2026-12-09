@@ -1,135 +1,104 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SANFORD BERGE COFFEE HOUSE | Gallery</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#24170f">
+  <meta name="description" content="View the Sanford Berge Coffee House gallery in Kothrud, Pune.">
+  <title>Gallery | Sanford Berge Coffee House</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
 </head>
 <body>
-    <!-- Sticky top navigation bar -->
-    <header class="site-header">
-        <div class="container navbar">
-            <a href="./index.html" class="brand-name">SANFORD BERGE COFFEE HOUSE</a>
-            <button type="button" id="menuToggleBtn" class="menu-toggle" aria-label="Toggle navigation menu">Menu</button>
-            <nav id="mainNav" class="nav-links">
-                <a href="./index.html" class="nav-link">Home</a>
-                <a href="./menu.html" class="nav-link">Menu</a>
-                <a href="./gallery.html" class="nav-link active">Gallery</a>
-                <a href="./contact.html" class="nav-link">Contact</a>
-            </nav>
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="./index.html" class="brand-name">SANFORD BERGE COFFEE HOUSE</a>
+      <button type="button" id="menuToggleBtn" class="menu-toggle"
+              aria-label="Toggle navigation" aria-expanded="false">Menu</button>
+      <nav id="mainNav" class="nav-links" aria-label="Main navigation">
+        <a href="./index.html" class="nav-link">Home</a>
+        <a href="./menu.html" class="nav-link">Menu</a>
+        <a href="./gallery.html" class="nav-link active" aria-current="page">Gallery</a>
+        <a href="./contact.html" class="nav-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-section">
+      <div class="container hero-content">
+        <p class="eyebrow">A glimpse of the café</p>
+        <h1>Gallery</h1>
+        <p class="hero-subtitle">
+          Browse café photos and get a feel for Sanford Berge Coffee House.
+        </p>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="container">
+        <h2 class="section-heading">Coffee, treats &amp; café moments</h2>
+        <p class="section-intro">
+          These images use the photo filenames referenced on the homepage.
+          If an image doesn’t appear, we’ll correct its filename in a later step.
+        </p>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item">
+            <img src="./hot-coffee.webp" alt="Hot coffee">
+            <figcaption>Hot coffee</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="./cold-drink.webp" alt="Cold café drink">
+            <figcaption>Cold drinks</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="./snacks-burgers.webp" alt="Café snack">
+            <figcaption>Snacks &amp; bites</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="./cafe-interior.webp" alt="Café interior">
+            <figcaption>Café atmosphere</figcaption>
+          </figure>
         </div>
-    </header>
 
-    <main>
-        <section class="page-header">
-            <div class="container">
-                <h1>Photo Gallery</h1>
-                <p>A closer look at our coffee pours, desserts, snacks, and cafe moments.</p>
-            </div>
-        </section>
-
-        <!-- Interactive featured photo slider -->
-        <section class="section-block">
-            <div class="container">
-                <h2 class="section-heading">Featured Photo Spotlight</h2>
-                <div class="spotlight-box">
-                    <img id="spotlightImage" src="./images/hot-coffee.webp" alt="Latte art served in a dark cup at Sanford Berge Coffee House">
-                    <div class="spotlight-caption">
-                        <p id="spotlightTitle" class="spotlight-title">Hot Coffee &amp; Latte Art (1 of 5)</p>
-                        <div class="spotlight-controls">
-                            <button type="button" id="prevPhotoBtn" class="btn btn-secondary">Previous</button>
-                            <button type="button" id="nextPhotoBtn" class="btn btn-primary">Next</button>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Gallery grid -->
-        <section class="section-block section-alt">
-            <div class="container">
-                <h2 class="section-heading">All Gallery Photos</h2>
-                <div class="gallery-grid">
-                    <figure class="gallery-card">
-                        <img src="./images/hot-coffee.webp" alt="Latte art served in a dark cup at Sanford Berge Coffee House">
-                        <figcaption>Freshly poured hot coffee</figcaption>
-                    </figure>
-
-                    <figure class="gallery-card">
-                        <img src="./images/cold-drink.webp" alt="Chilled drink poured over ice with cookies beside it">
-                        <figcaption>Chilled drinks and sweet pairings</figcaption>
-                    </figure>
-
-                    <figure class="gallery-card">
-                        <img src="./images/chocolate-cake.webp" alt="Slice of rich chocolate layer cake">
-                        <figcaption>Rich chocolate cake slice</figcaption>
-                    </figure>
-
-                    <figure class="gallery-card">
-                        <img src="./images/snacks-burgers.webp" alt="Gourmet veggie burger and crispy fries served on a wooden board">
-                        <figcaption>Burgers &amp; crispy fries</figcaption>
-                    </figure>
-
-                    <figure class="gallery-card">
-                        <img src="./images/cafe-interior.webp" alt="Warm coffee house table setup at Sanford Berge Coffee House">
-                        <figcaption>Cozy coffee table setup in Kothrud</figcaption>
-                    </figure>
-                </div>
-            </div>
-        </section>
-
-        <section class="cta-banner">
-            <div class="container cta-inner">
-                <div>
-                    <h2>Ready to Visit in Person?</h2>
-                    <p>Find us at Right Bhusari Colony, Paud Road, Kothrud, Pune.</p>
-                </div>
-                <div class="cta-buttons">
-                    <a href="https://maps.google.com/?q=Right+Bhusari+Colony+Paud+Road+Kothrud+Pune" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Find Location</a>
-                    <a href="./contact.html" class="btn btn-secondary">Book Now</a>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <!-- Footer -->
-    <footer class="site-footer">
-        <div class="container footer-grid">
-            <div>
-                <h3>SANFORD BERGE COFFEE HOUSE</h3>
-                <p>Shop Number 6, Lane Number 4B, Right Bhusari Colony, Paud Road, Kothrud, Pune</p>
-                <p>Phone: [TO REPLACE]</p>
-                <p>Email: [TO REPLACE]</p>
-            </div>
-
-            <div>
-                <h3>Quick Links</h3>
-                <ul class="footer-list">
-                    <li><a href="./index.html">Home</a></li>
-                    <li><a href="./menu.html">Menu</a></li>
-                    <li><a href="./gallery.html">Gallery</a></li>
-                    <li><a href="./contact.html">Contact</a></li>
-                </ul>
-            </div>
-
-            <div>
-                <h3>Connect With Us</h3>
-                <ul class="footer-list">
-                    <li><a href="https://maps.google.com/?q=Right+Bhusari+Colony+Paud+Road+Kothrud+Pune" target="_blank" rel="noopener noreferrer">Google Maps Location</a></li>
-                    <li><a href="[TO REPLACE: Instagram or Social URL]">Instagram / Social Media</a></li>
-                    <li><a href="tel:+910000000000">Direct Phone Call</a></li>
-                </ul>
-            </div>
+        <div class="about-box menu-note">
+          <h2>Come visit us</h2>
+          <p>Find Sanford Berge Coffee House in Kothrud, Pune.</p>
+          <a href="./contact.html" class="btn btn-primary">Visit Information</a>
         </div>
-        <div class="container footer-bottom">
-            <p>SANFORD BERGE COFFEE HOUSE &copy; 2026. All rights reserved.</p>
-        </div>
-    </footer>
+      </div>
+    </section>
+  </main>
 
-    <script src="script.js"></script>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>SANFORD BERGE COFFEE HOUSE</h3>
+        <p>Shop Number 6, Lane Number 4B, Right Bhusari Colony, Paud Road, Kothrud, Pune.</p>
+      </div>
+      <div>
+        <h3>Explore</h3>
+        <ul class="footer-list">
+          <li><a href="./index.html">Home</a></li>
+          <li><a href="./menu.html">Menu</a></li>
+          <li><a href="./gallery.html">Gallery</a></li>
+          <li><a href="./contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Find Us</h3>
+        <p><a href="https://www.google.com/maps/search/?api=1&query=Sanford+Berge+Coffee+House+Kothrud+Pune"
+              target="_blank" rel="noopener noreferrer">Open Google Maps</a></p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>Sanford Berge Coffee House</p>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
 </body>
 </html>
